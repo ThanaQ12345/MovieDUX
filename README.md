@@ -1,70 +1,183 @@
-# Getting Started with Create React App
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+<div align="center">
 
-## Available Scripts
+# 🎬 MovieDux
 
-In the project directory, you can run:
+### A Modern Movie Discovery Platform
 
-### `npm start`
+Browse, search, and curate your favorite films with a sleek, cinematic interface.
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+[![Live Demo](https://img.shields.io/badge/Live_Demo-moviedux--ui.vercel.app-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://moviedux-ui.vercel.app/)
+[![React](https://img.shields.io/badge/React-18-61DAFB?style=for-the-badge&logo=react&logoColor=black)](https://reactjs.org/)
+[![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)](https://vitejs.dev/)
+[![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)](#-license)
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+</div>
 
-### `npm test`
+---
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+## 📖 Overview
 
-### `npm run build`
+**MovieDux** is a comprehensive movie discovery and management platform built with React.js. It delivers a rich, immersive browsing experience through a modern dark theme, glass-morphism effects, and cinematic hero sections — all fully responsive across mobile, tablet, and desktop.
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+Whether you're a casual viewer or a die-hard cinephile, MovieDux helps you discover new films, filter by genre and rating, search instantly, and build a personal watchlist.
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+> 🔗 **Live Site:** [https://moviedux-ui.vercel.app/](https://moviedux-ui.vercel.app/)
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+---
 
-### `npm run eject`
+## 📸 Screenshots
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+### 🏠 Home / Hero Section
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+<img width="1897" height="867" alt="MovieDux Home" src="https://github.com/user-attachments/assets/817547c7-f86c-4e86-8f50-b8926fb98952" />
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+*Cinematic hero section with featured movies and a dark glass-morphism UI.*
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+### 🔍 Search & Filtering
 
-## Learn More
+<img width="1900" height="862" alt="MovieDux Search" src="https://github.com/user-attachments/assets/760af5d6-cd2f-414b-adbd-0e21f822cd80" />
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+*Real-time search with genre and rating filters.*
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+### 🎞️ Movie Details
 
-### Code Splitting
+<img width="1901" height="863" alt="MovieDux Details" src="https://github.com/user-attachments/assets/1ae34a25-1825-4b96-ac4b-32bfce8aba0f" />
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+*Detailed view with poster, synopsis, cast, and ratings.*
 
-### Analyzing the Bundle Size
+### ❤️ Watchlist
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+<img width="1900" height="866" alt="MovieDux Watchlist" src="https://github.com/user-attachments/assets/2accb844-b68f-478b-8928-750f64752850" />
 
-### Making a Progressive Web App
+<img width="1897" height="810" alt="MovieDux Watchlist" src="https://github.com/user-attachments/assets/4e4bb51e-de0b-4e96-98d5-5b5149bf168e" />
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+*A personal watchlist persisted across sessions.*
 
-### Advanced Configuration
+---
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+## ✨ Features
 
-### Deployment
+- 🎥 **Interactive movie database** with 20+ curated films
+- 🎨 **Modern dark theme** with glass-morphism effects
+- 📱 **Fully responsive** design for mobile, tablet, and desktop
+- ⭐ **Advanced filtering** by genre and rating
+- 🔍 **Instant search** across the catalogue
+- 🎬 **Cinematic hero sections** with smooth transitions
+- ❤️ **Personal watchlist** with persistent storage
+- ⚡ **Fast, optimized** build deployed on Vercel
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+---
 
-### `npm run build` fails to minify
+## 🛠️ Tech Stack
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+| Layer | Technology |
+|-------|------------|
+| Framework | React.js |
+| Routing | React Router |
+| Styling | SCSS / CSS Modules |
+| HTTP Client | Axios |
+| Carousel | Swiper.js |
+| State / Auth | React Context + localStorage |
+| Build Tool | Vite |
+| Deployment | Vercel |
+
+---
+
+## 🚀 Getting Started
+
+### Prerequisites
+
+- Node.js `>= 18`
+- npm or yarn
+
+### Installation
+
+```bash
+# Clone the repository
+git clone https://github.com/<your-username>/moviedux-ui.git
+
+# Navigate into the project
+cd moviedux-ui
+
+# Install dependencies
+npm install
+
+# Start the development server
+npm run dev
+```
+
+The app will run at `http://localhost:5173`.
+
+### Build for Production
+
+```bash
+npm run build
+npm run preview
+```
+
+---
+
+## 📁 Project Structure
+
+```text
+moviedux-ui/
+├── public/
+├── src/
+│   ├── assets/          # Images, icons, fonts
+│   ├── components/      # Reusable UI components
+│   ├── pages/           # Route-level pages
+│   ├── context/         # Global state & auth
+│   ├── hooks/           # Custom React hooks
+│   ├── styles/          # SCSS partials
+│   ├── utils/           # Helpers & API calls
+│   ├── App.jsx
+│   └── main.jsx
+├── screenshots/         # README images
+├── index.html
+├── package.json
+└── vite.config.js
+```
+
+---
+
+## 🧭 Usage
+
+1. **Browse** the home page to explore featured and trending movies.
+2. **Search** by title or **filter** by genre and rating.
+3. **Open** any movie to view full details.
+4. **Add** films to your watchlist — saved via `localStorage`.
+5. Enjoy a seamless experience across every device.
+
+---
+
+## 🤝 Contributing
+
+Contributions are welcome!
+
+```bash
+# Fork, then create a feature branch
+git checkout -b feature/amazing-feature
+
+# Commit your changes
+git commit -m "Add amazing feature"
+
+# Push and open a Pull Request
+git push origin feature/amazing-feature
+```
+
+---
+
+## 📄 License
+
+Distributed under the **MIT License**. See `LICENSE` for details.
+
+---
+
+<div align="center">
+
+**Built with ❤️ using React**
+
+⭐ If you like this project, give it a star!
+
+</div>
